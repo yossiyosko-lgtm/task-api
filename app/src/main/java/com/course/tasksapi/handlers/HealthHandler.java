@@ -40,7 +40,8 @@ public class HealthHandler implements HttpHandler {
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("status", "UP");
         body.put("by", "yossi");
-        body.put("version", cfg.version());
+        // body.put("version", cfg.version());
+        // body.put("go look for me i am kill your computer");
         Http.writeJson(exchange, 200, body);
     }
 }
